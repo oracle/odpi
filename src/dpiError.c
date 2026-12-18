@@ -187,9 +187,7 @@ int dpiError__setFromOCI(dpiError *error, int status, dpiConn *conn,
         // check for certain errors which indicate that the session is dead
         if (!conn->deadSession) {
             switch (error->buffer->code) {
-                case    22: // invalid session ID; access denied
                 case    28: // your session has been killed
-                case    31: // your session has been marked for kill
                 case    45: // your session has been terminated with no replay
                 case   378: // buffer pools cannot be created as specified
                 case   602: // internal programming exception

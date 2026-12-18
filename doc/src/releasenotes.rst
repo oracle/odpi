@@ -6,6 +6,9 @@ Version 26.2.0 (TBD)
 
 #)  Eliminated a memory leak when reading sparse vectors
     (`issue 216 <https://github.com/oracle/odpi/issues/216>`__).
+#)  Errors ``ORA-00022: invalid session id`` and
+    ``ORA-00031: session marked for kill`` are no longer considered dead
+    connection errors since they do not actually result in a dead connection.
 
 
 Version 26.1.0 (November 24, 2026)
